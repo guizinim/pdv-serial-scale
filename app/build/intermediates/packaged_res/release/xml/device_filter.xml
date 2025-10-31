@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PL2303 (Prolific) - Chipsets comuns para adaptadores USB-Serial -->
+    <usb-device vendor-id="1659" product-id="8963" />
+    <usb-device vendor-id="067b" product-id="2303" />
+
+    <!-- FTDI - Chipsets confiáveis -->
+    <usb-device vendor-id="0403" product-id="6001" />
+    <usb-device vendor-id="0403" product-id="6015" />
+
+    <!-- CH340/CH341 (WCH) - Chipsets econômicos -->
+    <usb-device vendor-id="1a86" product-id="7523" />
+    <usb-device vendor-id="1a86" product-id="5523" />
+
+    <!-- Vendor ID específico da balança (6790) -->
+    <usb-device vendor-id="6790" />
+
+    <!-- CDC-ACM genérico - Para dispositivos que se enumeram como CDC -->
+    <usb-device class="2" subclass="2" protocol="1" />
+</resources>

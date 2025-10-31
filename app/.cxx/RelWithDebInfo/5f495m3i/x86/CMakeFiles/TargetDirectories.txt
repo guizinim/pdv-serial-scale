@@ -1,0 +1,3 @@
+C:/Users/Guilherme/Documents/Codigos/Balança Funcionando/Balança/app/.cxx/RelWithDebInfo/5f495m3i/x86/CMakeFiles/comserial.dir
+C:/Users/Guilherme/Documents/Codigos/Balança Funcionando/Balança/app/.cxx/RelWithDebInfo/5f495m3i/x86/CMakeFiles/edit_cache.dir
+C:/Users/Guilherme/Documents/Codigos/Balança Funcionando/Balança/app/.cxx/RelWithDebInfo/5f495m3i/x86/CMakeFiles/rebuild_cache.dir

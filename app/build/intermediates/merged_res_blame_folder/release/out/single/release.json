@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.pdvserialscale.app-merged_res-29:/drawable_ic_scale_foreground.xml.flat",
+        "source": "com.example.pdvserialscale.app-main-30:/drawable/ic_scale_foreground.xml"
+    },
+    {
+        "merged": "com.example.pdvserialscale.app-merged_res-29:/xml_device_filter.xml.flat",
+        "source": "com.example.pdvserialscale.app-main-30:/xml/device_filter.xml"
+    },
+    {
+        "merged": "com.example.pdvserialscale.app-merged_res-29:/layout_activity_main.xml.flat",
+        "source": "com.example.pdvserialscale.app-main-30:/layout/activity_main.xml"
+    }
+]

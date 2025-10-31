@@ -1,0 +1,162 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.pdvserialscale"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml
+10
+11    <!-- Requisito: Android 3.1+ (API Level 12) - configurado minSdk 21 -->
+12    <uses-feature
+12-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:6:5-86
+13        android:name="android.hardware.usb.host"
+13-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:6:19-59
+14        android:required="true" />
+14-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:6:60-83
+15    <!-- Permissão de rede para cliente TCP (COM→TCP) -->
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:8:5-67
+16-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:8:22-64
+17
+18    <!-- Permissões USB necessárias -->
+19    <uses-permission android:name="android.permission.USB_PERMISSION" />
+19-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:11:5-73
+19-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:11:22-70
+20    <uses-permission android:name="android.hardware.usb.host" />
+20-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:12:5-65
+20-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:12:22-62
+21
+22    <permission
+22-->[androidx.core:core:1.9.0] C:\Users\Guilherme\.gradle\caches\transforms-3\43eeba27e46c0f9e8270c8e6a59600bf\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.example.pdvserialscale.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.9.0] C:\Users\Guilherme\.gradle\caches\transforms-3\43eeba27e46c0f9e8270c8e6a59600bf\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.9.0] C:\Users\Guilherme\.gradle\caches\transforms-3\43eeba27e46c0f9e8270c8e6a59600bf\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.example.pdvserialscale.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.9.0] C:\Users\Guilherme\.gradle\caches\transforms-3\43eeba27e46c0f9e8270c8e6a59600bf\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.9.0] C:\Users\Guilherme\.gradle\caches\transforms-3\43eeba27e46c0f9e8270c8e6a59600bf\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+27    <uses-permission android:name="android.permission.REORDER_TASKS" />
+27-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:24:5-72
+27-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:24:22-69
+28
+29    <application
+29-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:14:5-41:19
+30        android:allowBackup="true"
+30-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:15:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.9.0] C:\Users\Guilherme\.gradle\caches\transforms-3\43eeba27e46c0f9e8270c8e6a59600bf\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+32        android:label="@string/app_name"
+32-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:16:9-41
+33        android:supportsRtl="true"
+33-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:17:9-35
+34        android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
+34-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:18:9-65
+35        <activity
+35-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:20:9-39:20
+36            android:name="com.example.pdvserialscale.MainActivity"
+36-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:21:13-41
+37            android:exported="true" >
+37-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:22:13-36
+38            <intent-filter>
+38-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:24:13-27:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:17-69
+39-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:26:17-77
+41-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:26:27-74
+42            </intent-filter>
+43
+44            <!-- Intent-filter para detecção automática de dispositivos USB -->
+45            <intent-filter>
+45-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:30:13-32:29
+46                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+46-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:31:17-90
+46-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:31:25-87
+47            </intent-filter>
+48
+49            <!-- Meta-data para filtro de dispositivos -->
+50            <meta-data
+50-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:35:13-37:57
+51                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+51-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:36:17-79
+52                android:resource="@xml/device_filter" />
+52-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:37:17-54
+53        </activity>
+54
+55        <provider
+55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+56            android:name="androidx.startup.InitializationProvider"
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+57            android:authorities="com.example.pdvserialscale.androidx-startup"
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+58            android:exported="false" >
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+59            <meta-data
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+61                android:value="androidx.startup" />
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Guilherme\.gradle\caches\transforms-3\f5bce95adc2736b0739e9bbfa23aa81b\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+62            <meta-data
+62-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Guilherme\.gradle\caches\transforms-3\8af27606e6293b3b18c49e9b214e0d7e\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+63                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+63-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Guilherme\.gradle\caches\transforms-3\8af27606e6293b3b18c49e9b214e0d7e\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+64                android:value="androidx.startup" />
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Guilherme\.gradle\caches\transforms-3\8af27606e6293b3b18c49e9b214e0d7e\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+65        </provider>
+66
+67        <activity
+67-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:27:9-34:20
+68            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+68-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:28:13-99
+69            android:exported="true"
+69-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:29:13-36
+70            android:theme="@android:style/Theme" >
+70-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:30:13-49
+71            <intent-filter>
+71-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:31:13-33:29
+72                <action android:name="android.intent.action.MAIN" />
+72-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:17-69
+72-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:25-66
+73            </intent-filter>
+74        </activity>
+75        <activity
+75-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:35:9-42:20
+76            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+76-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:36:13-95
+77            android:exported="true"
+77-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:37:13-36
+78            android:theme="@android:style/Theme" >
+78-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:38:13-49
+79            <intent-filter>
+79-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:31:13-33:29
+80                <action android:name="android.intent.action.MAIN" />
+80-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:17-69
+80-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:25-66
+81            </intent-filter>
+82        </activity>
+83        <activity
+83-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:43:9-50:20
+84            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+84-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:44:13-103
+85            android:exported="true"
+85-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:45:13-36
+86            android:theme="@android:style/Theme.Dialog" >
+86-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:46:13-56
+87            <intent-filter>
+87-->[androidx.test:core:1.4.0] C:\Users\Guilherme\.gradle\caches\transforms-3\993fd0fec465ecb5ae74bad492c711bc\transformed\core-1.4.0\AndroidManifest.xml:31:13-33:29
+88                <action android:name="android.intent.action.MAIN" />
+88-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:17-69
+88-->C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\src\main\AndroidManifest.xml:25:25-66
+89            </intent-filter>
+90        </activity>
+91    </application>
+92
+93</manifest>

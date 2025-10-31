@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_scale_foreground
+id btnConectar
+id btnConectarCom
+id btnDesconectar
+id scrollView
+id txtLog
+id txtPeso
+id txtStatus
+layout activity_main
+string app_name
+xml device_filter

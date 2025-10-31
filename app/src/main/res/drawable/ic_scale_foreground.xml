@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple scale icon: base platform + pillar + tray arms -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,84h68a4,4 0 0 1 0,8H20a4,4 0 0 1 0,-8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,30h4v40h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,38h52a2,2 0 0 1 0,4H28a2,2 0 0 1 0,-4z"/>
+    <!-- left arm -->
+    <path
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:pathData="M40,42 L28,60"/>
+    <!-- right arm -->
+    <path
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000"
+        android:pathData="M68,42 L80,60"/>
+    <!-- left tray -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,60h16a0,0 0 0 1 0,0v2a8,8 0 0 1 -8,8h0a8,8 0 0 1 -8,-8z"/>
+    <!-- right tray -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,60h16a0,0 0 0 1 0,0v2a8,8 0 0 1 -8,8h0a8,8 0 0 1 -8,-8z"/>
+</vector>
+

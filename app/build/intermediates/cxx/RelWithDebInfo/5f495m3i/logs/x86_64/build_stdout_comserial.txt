@@ -1,0 +1,3 @@
+ninja: Entering directory `C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\.cxx\RelWithDebInfo\5f495m3i\x86_64'
+[1/2] Building CXX object CMakeFiles/comserial.dir/comserial.cpp.o
+[2/2] Linking CXX shared library "C:\Users\Guilherme\Documents\Codigos\Balança Funcionando\Balança\app\build\intermediates\cxx\RelWithDebInfo\5f495m3i\obj\x86_64\libcomserial.so"

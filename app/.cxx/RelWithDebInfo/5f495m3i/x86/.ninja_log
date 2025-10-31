@@ -1,0 +1,6 @@
+# ninja log v5
+1	855	7834466283382859	CMakeFiles/comserial.dir/comserial.cpp.o	c487300affaa830c
+860	1039	7834466285615431	C:/Users/Guilherme/Documents/Codigos/Balança Funcionando/Balança/app/build/intermediates/cxx/RelWithDebInfo/5f495m3i/obj/x86/libcomserial.so	36ca5845f7c3813b
+1	14	0	clean	666b268f076677b8
+5	1416	7834488650467253	CMakeFiles/comserial.dir/comserial.cpp.o	c487300affaa830c
+1417	1602	7834488652534615	C:/Users/Guilherme/Documents/Codigos/Balança Funcionando/Balança/app/build/intermediates/cxx/RelWithDebInfo/5f495m3i/obj/x86/libcomserial.so	36ca5845f7c3813b
